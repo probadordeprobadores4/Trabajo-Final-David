@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>NeoApps - Contacto</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.css">
+
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo"><a href="../index.html">NeoApps<span>.</span></a></div>
+      <nav class="nav">
+        <a href="../index.html" class="nav-link">Inicio</a>
+        <a href="galeria.html" class="nav-link">Galería</a>
+        <a href="presupuesto.html" class="nav-link">Presupuesto</a>
+        <a href="contacto.html" class="nav-link active">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container">
+      <h1>Contacto</h1>
+
+      <div class="info-contacto">
+        <p><strong>Dirección:</strong> Plaza Mayor, Madrid, España</p>
+        <p><strong>Teléfono:</strong> 643 252 865</p>
+        <p><strong>Email:</strong> contacto@neoapps.com</p>
+      </div>
+
+      <div id="ruta-info">Detectando tu ubicación y calculando la ruta...</div>
+      <div id="map"></div>
+    </section>
+  </main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <!-- Redes sociales -->
+        <div class="footer-social">
+            <a href="https://www.facebook.com" target="_blank" aria-label="Facebook" >
+                <img src="../images/fc.png" alt="Facebook" class="social-icon" width="250" height="250">
+            </a>
+            <a href="https://www.instagram.com" target="_blank" aria-label="Instagram">
+                <img src="../images/ig.png" alt="Instagram" class="social-icon" width="1200" height="1200">
+            </a>
+            <a href="https://www.linkedin.com" target="_blank" aria-label="LinkedIn">
+                <img src="../images/lik.png" alt="LinkedIn" class="social-icon" width="1024" height="1024">
+            </a>
+        </div>
+
+        <!-- Dirección -->
+        <p>📍 Plaza Mayor, Madrid, España</p>
+
+        <!-- Aviso legal -->
+        <p>Aviso legal</p>
+
+        <!-- Copyright -->
+        <p>&copy; 2025 NeoApps</p>
+    </div>
+</footer>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<script src="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.min.js"></script>
+
+<script src="../js/contacto.js" defer></script>
+
+</body>
+</html>
